@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['0_0',['2023-12-25 -&gt; 1.1.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-12-25---110',1,'']]],
+  ['0_200_1',['2024-01-09 -&gt; 2.0.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-01-09---200',1,'']]],
+  ['0_201【失效，请使用v2_200_202及以上版本】_2',['2024-01-27 -&gt; 2.0.1【失效，请使用v2.0.2及以上版本】',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-01-27---201失效请使用v202及以上版本',1,'']]],
+  ['0_201_3',['2023-10-14 -&gt; 1.0.1',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-14---101',1,'']]],
+  ['0_202_4',['0 2',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-26---102',1,'2023-10-26 -&gt; 1.0.2'],['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-02-07---202',1,'2024-02-07 -&gt; 2.0.2']]],
+  ['0_204_5',['2023-11-02 -&gt; 1.0.4',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-11-02---104',1,'']]],
+  ['0_205_6',['2023-11-10 -&gt; 1.0.5',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-11-10---105',1,'']]],
+  ['0_205_200_7',['2023-05-28 -&gt; 0.5.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-05-28---050',1,'']]],
+  ['0_205_201_8',['0.5.1',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md051',1,'']]],
+  ['0_205_202_9',['0.5.2',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md052',1,'']]],
+  ['0_206_10',['2023-11-19 -&gt; 1.0.6',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-11-19---106',1,'']]],
+  ['0_206_200_11',['2023-09-27 -&gt; 0.6.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-09-27---060',1,'']]],
+  ['0_207_200_12',['2023-10-09 -&gt; 0.7.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-09---070',1,'']]],
+  ['0_207_201_13',['2023-10-09 -&gt; 0.7.1',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-09---071',1,'']]],
+  ['01_2009_202_200_200_14',['2024-01-09 -&gt; 2.0.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-01-09---200',1,'']]],
+  ['01_2027_202_200_201【失效，请使用v2_200_202及以上版本】_15',['2024-01-27 -&gt; 2.0.1【失效，请使用v2.0.2及以上版本】',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-01-27---201失效请使用v202及以上版本',1,'']]],
+  ['02_2007_202_200_202_16',['2024-02-07 -&gt; 2.0.2',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-02-07---202',1,'']]],
+  ['02_201_200_204_17',['2023-11-02 -&gt; 1.0.4',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-11-02---104',1,'']]],
+  ['05_2028_200_205_200_18',['2023-05-28 -&gt; 0.5.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-05-28---050',1,'']]],
+  ['07_202_200_202_19',['2024-02-07 -&gt; 2.0.2',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-02-07---202',1,'']]],
+  ['09_200_207_200_20',['2023-10-09 -&gt; 0.7.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-09---070',1,'']]],
+  ['09_200_207_201_21',['2023-10-09 -&gt; 0.7.1',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-10-09---071',1,'']]],
+  ['09_202_200_200_22',['2024-01-09 -&gt; 2.0.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2024-01-09---200',1,'']]],
+  ['09_2027_200_206_200_23',['2023-09-27 -&gt; 0.6.0',['../md__c_1_2src_2_qt_2_s_a_ribbon_2changlog.html#autotoc_md2023-09-27---060',1,'']]]
+];
